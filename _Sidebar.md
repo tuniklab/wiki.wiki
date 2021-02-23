@@ -7,5 +7,5 @@
 - [Mariusz Paper Google Viewer (Broken)](https://docs.google.com/viewer?url=$https://github.com/tuniklab/wiki/blob/master/pdf/s12984-019-0525-9.pdf)
 
 
-**Private Pages**
+**Private Pages (Will only work if you have access)**
 - [VEC/VEL](https://github.com/tuniklab/TunikLab/wiki)
