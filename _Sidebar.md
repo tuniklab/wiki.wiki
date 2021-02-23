@@ -4,7 +4,8 @@
 
 **Papers (Testing PDF Options)**
 - [Mariusz Paper Github](https://github.com/tuniklab/wiki/blob/master/pdf/s12984-019-0525-9.pdf)
-- [Mariusz Paper Google Viewer (Broken)](https://docs.google.com/viewer?url=$https://github.com/tuniklab/wiki/blob/master/pdf/s12984-019-0525-9.pdf)
+- [Mariusz Paper Google Viewer](https://docs.google.com/viewer?url=$https://raw.githubusercontent.com/tuniklab/wiki/master/pdf/s12984-019-0525-9.pdf)
+
 
 
 **Private Pages (Will only work if you have access)**
