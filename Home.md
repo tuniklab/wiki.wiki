@@ -27,7 +27,7 @@ You can make things **Bold**, *Italics*, ~strikethrough~.
 ##### Heading 5
 ###### Heading 6
 
-You can link to other sections like this [Link to top MNL section](#Movement-Neuroscience-Lab-(MNL)-Wiki)
+You can link to other sections like this [Link to top MNL section](#Movement-Neuroscience-Lab-MNL-Wiki)
 
 You can do in-line code like this: `print("Hello World!")`
 
