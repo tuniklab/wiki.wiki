@@ -1,5 +1,5 @@
 [Home](https://github.com/tuniklab/wiki/wiki)
 
-#### Private Pages
----
+
+[Private Pages](https://github.com/tuniklab/wiki/private-pages)
 * [VEC/VEL](https://github.com/tuniklab/TunikLab/wiki)
