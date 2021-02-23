@@ -3,7 +3,9 @@
 - [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
 
 **Papers (Testing PDF Options)**
-- [Mariusz Paper](https://github.com/tuniklab/wiki/blob/master/pdf/s12984-019-0525-9.pdf)
+- [Mariusz Paper Github](https://github.com/tuniklab/wiki/blob/master/pdf/s12984-019-0525-9.pdf)
+- [Mariusz Paper Google Viewer (Broken)](https://docs.google.com/viewer?url=$https://github.com/tuniklab/wiki/blob/master/pdf/s12984-019-0525-9.pdf)
+
 
 **Private Pages**
 - [VEC/VEL](https://github.com/tuniklab/TunikLab/wiki)
