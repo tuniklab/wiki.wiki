@@ -1,5 +1,6 @@
 **Main Topics**
 - [Home](https://github.com/tuniklab/wiki/wiki)
+- [Getting Started](https://github.com/tuniklab/wiki/wiki/Getting-Started)
 - [Communication](https://github.com/tuniklab/wiki/wiki/Communication)
 - [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
 - [Manuals](https://github.com/tuniklab/wiki/wiki/Manuals)
