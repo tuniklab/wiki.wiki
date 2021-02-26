@@ -2,10 +2,9 @@
 - [Home](https://github.com/tuniklab/wiki/wiki)
 - [Getting Started](https://github.com/tuniklab/wiki/wiki/Getting-Started)
 - [Communication](https://github.com/tuniklab/wiki/wiki/Communication)
-- [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
 - [Manuals](https://github.com/tuniklab/wiki/wiki/Manuals)
 - [Github and Code Repositories](https://github.com/tuniklab/wiki/wiki/Github-and-Code-Repositories)
-
+- [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
 
 **Papers (Testing PDF Options)**
 - [Mariusz Paper Github](https://github.com/tuniklab/wiki/blob/master/pdf/s12984-019-0525-9.pdf)
