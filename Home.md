@@ -9,8 +9,8 @@ Welcome to the MNL Wiki! Here you will find information based on all ongoing pro
 
 #
 
-Principal Investigator (PI): 
-Gene Tunik, PhD, PT<br/>
+Principal Investigator (PI):<br/>
+[Eugene Tunik](https://bouve.northeastern.edu/bchs/directory/eugene-tunik/), PhD, PT<br/>
 
 Lab Address: <br/>
 Northeastern University <br/>
