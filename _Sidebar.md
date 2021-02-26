@@ -9,7 +9,6 @@
 - [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
 
 **Private Pages (only with access)**
-- [VEC/VEL](https://github.com/tuniklab/TunikLab/wiki)
 - [Accounts & Access](https://github.com/tuniklab/wiki/wiki/Accounts-&-Access)
 
 **Important links**
