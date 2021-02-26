@@ -8,8 +8,7 @@ Welcome to the MNL Wiki! Here you will find information based on all ongoing pro
 * Use the sidebar on the right to navigate to specific pages.
 
 #
-Principal Investigator (PI): 
-* [**Eugene Tunik**](https://bouve.northeastern.edu/bchs/directory/eugene-tunik/), PhD, PT<br/>
+Principal Investigator (PI):[**Prof. Gene Tunik**](https://bouve.northeastern.edu/bchs/directory/eugene-tunik/), PhD, PT<br/>
 
 **Movement Neuroscience Laboratory**<br/>
 Northeastern University<br/>
