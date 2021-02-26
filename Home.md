@@ -8,7 +8,7 @@ Welcome to the MNL Wiki! Here you will find information based on all ongoing pro
 * Use the sidebar on the right to navigate to specific pages.
 
 #
-
+Contact:<br/>
 Principal Investigator (PI): [**Eugene Tunik**](https://bouve.northeastern.edu/bchs/directory/eugene-tunik/), PhD, PT<br/>
 
 **Movement Neuroscience Laboratory**<br/>
@@ -19,7 +19,6 @@ Department of Physical Therapy, Movement, and Rehabilitation Science <br/>
 404 Robinson Hall <br/>
 Boston, MA, 02115<br/>
 
-Contact:
 * Lab: 617-373-4536
 * Office: 617-373-2924
 * E-mail: tuniklab@gmail.com
