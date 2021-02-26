@@ -15,4 +15,5 @@
 
 **Private Pages (Will only work if you have access)**
 - [VEC/VEL](https://github.com/tuniklab/TunikLab/wiki)
+- [Accounts & Access](https://github.com/tuniklab/wiki/wiki/Accounts-&-Access)
 
