@@ -1,1 +1,1 @@
-- [Paper_1](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/tuniklab/wiki/master/pdf/Todd2020_Article_ReductionOfAuditoryInputImprov.pdf)
+- [Synergy]
