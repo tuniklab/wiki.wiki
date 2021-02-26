@@ -5,7 +5,7 @@ Welcome to the MNL Wiki! Here you will find information based on all ongoing pro
 
 # 
 
-* Use the sidebar on the right to navigate to specific pages.
+* Use the sidebar on the right to navigate to specific pages ->
 
 #
 Principal Investigator (PI): [**Gene Tunik**](https://bouve.northeastern.edu/bchs/directory/eugene-tunik/), PhD, PT<br/>
