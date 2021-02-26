@@ -1,1 +1,1 @@
-- [Furmanek et al. 2019](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/tuniklab/wiki/master/pdf/s12984-019-0525-9.pdf)
+- [Furmanek et al. 2019, JNER](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/tuniklab/wiki/master/pdf/s12984-019-0525-9.pdf)
