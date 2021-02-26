@@ -4,7 +4,7 @@
 - [Communication](https://github.com/tuniklab/wiki/wiki/Communication)
 - [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
 - [Manuals](https://github.com/tuniklab/wiki/wiki/Manuals)
-- [Github and Code Repositories]https://github.com/tuniklab/wiki/wiki/Github-and-Code-Repositories
+- [Github and Code Repositories](https://github.com/tuniklab/wiki/wiki/Github-and-Code-Repositories)
 
 
 **Papers (Testing PDF Options)**
