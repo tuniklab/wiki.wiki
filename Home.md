@@ -9,7 +9,9 @@ Welcome to the MNL Wiki! Here you will find information based on all ongoing pro
 
 #
 
-Principal Investigator (PI): Eugene Tunik, PhD, PT<br/>
+Principal Investigator (PI): 
+Gene Tunik, PhD, PT<br/>
+
 Lab Address: <br/>
 Northeastern University <br/>
 Department of Physical Therapy, Movement, and Rehabilitation Science <br/>
