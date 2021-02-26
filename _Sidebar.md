@@ -1,6 +1,8 @@
 **Main Topics**
 - [Home](https://github.com/tuniklab/wiki/wiki)
 - [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
+- [Manuals](https://github.com/tuniklab/wiki/wiki/Manuals)
+
 
 **Papers (Testing PDF Options)**
 - [Mariusz Paper Github](https://github.com/tuniklab/wiki/blob/master/pdf/s12984-019-0525-9.pdf)
