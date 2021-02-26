@@ -7,11 +7,10 @@
 - [Important Papers](https://github.com/tuniklab/wiki/wiki/Important-Papers)
 - [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
 
-**Important links**
-- [MNL](https://www.northeastern.edu/tuniklab/)
-
-
-**Private Pages (Will only work if you have access)**
+**Private Pages (Only with access)**
 - [VEC/VEL](https://github.com/tuniklab/TunikLab/wiki)
 - [Accounts & Access](https://github.com/tuniklab/wiki/wiki/Accounts-&-Access)
+
+**Important links**
+- [MNL](https://www.northeastern.edu/tuniklab/)
 
