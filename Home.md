@@ -1,14 +1,17 @@
 # Movement Neuroscience Lab (MNL) Wiki
 
-Welcome to the MNL Wiki! Here you will find information based on all on going projects and technologies used in the lab. If a given link does not work, that indicates that the link you clicked on leads to a private wiki page - and you do not have permission to access it. If you believe you should have access to it, please contact Garrit Strenge (strenge.g@northeastern.edu).
+Welcome to the MNL Wiki! Here you will find information based on all ongoing projects and technologies used in the lab. If a given link does not work, that indicates that the link you clicked on leads to a private wiki page - and you do not have permission to access it. If you believe you should have access to it, please contact Garrit Strenge (strenge.g@northeastern.edu).
 
 
-# Welcome to the Movement Neuroscience Lab (MNL) Wiki
+# 
 
-Use the sidebar on the right to navigate to specific pages.
+* Use the sidebar on the right to navigate to specific pages.
 
 Principal Investigator (PI): Eugene Tunik, PhD, PT
-Lab Address: Northeastern University Department of Physical Therapy, Movement, and Rehabilitation Science 404 Robinson Hall Boston, MA, 02115
+Lab Address: 
+Northeastern University 
+Department of Physical Therapy, Movement, and Rehabilitation Science 
+404 Robinson Hall Boston, MA, 02115
 
 Telephone:
 Lab: 617-373-4536
