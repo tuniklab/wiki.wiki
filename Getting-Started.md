@@ -10,7 +10,6 @@ Below there is a check-list with things new MNL members need to get started. It 
 * [Github](https://github.com/tuniklab/wiki/wiki/Getting-Started#github)
 * [Slack](https://github.com/tuniklab/wiki/wiki/Getting-Started#slack)
 * [Access to lab](https://github.com/tuniklab/wiki/wiki/Getting-Started#access-to-lab)
-* [Lab webpage info](https://github.com/tuniklab/wiki/wiki/Getting-Started#lab-webpage-info)
 * [Lab orientation](https://github.com/tuniklab/wiki/wiki/Getting-Started#lab-orientation)
 * [Covid-19](https://github.com/tuniklab/wiki/wiki/Getting-Started#covid--19)
 
