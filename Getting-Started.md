@@ -37,6 +37,11 @@ Step 5:  Create user ID, password and assign email address, answer security ques
 Step 6:  Select: Biomedical Responsible Conduct of Research.  
 
 # Github
+Get a GitHub account using your @northeastern email (if you already have one, add your @northeastern email to your github account). Ask your advisor to add you to the tuniklab organization on GitHub, as well as on your lab team and any other appropriate teams.
+To be added, you need to provide your advisor with your GitHub account name. This is not the same as the email you used when you signed up. You can find your account name by clicking on your avatar picture on the top right corner of your screen; this will show you a menu saying "Signed in as" followed by your account name. Sending your email address will not allow your advisor to add you to github, unless you make your email public. This is not the default option when you sign up: your email is not public by default.
+More info on git & GitHub here. Membership to neu-spiral gives you unlimited private organization repositories, and ensures that code you contribute is accessible by members of your lab.
+
+
 # Slack
 # Access to lab
 # Lab orientation
