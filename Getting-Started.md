@@ -47,12 +47,12 @@ Step 6:  Select: Biomedical Responsible Conduct of Research.
 We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu email address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)
 
 # Lab orientation
-Once setup, please send to m.furmanek@northeastern.edu to the following info:
+Once setup, please send to m.furmanek@northeastern.edu the following info:
 1. @northeasrern, @gmial
 2. major, year, (graduate/undergraduate)
 3. phone number
 4. photo (file name: [FirtsName Surname]) to add to our [MNL webpage](https://www.northeastern.edu/tuniklab/current-lab-members/)
-5. If you haven't done it yet please schedule a lab-tour required for all new lab members.
+5. If you haven't done it yet please schedule a lab-tour required for all new lab members m.furmanek@northeastern.edu.
 
 
 
