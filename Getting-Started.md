@@ -56,7 +56,7 @@ Once setup, please send to m.furmanek@northeastern.edu the following info:
 
 
 # Access to lab
-In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to work early mornings/evenings or weekends you may ask for the key to the lab. Please contact m.furmanek@northeastern.edu if you will need lab-keys. Prepare a $20 deposit. 
+In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to work early mornings/evenings or weekends you may ask for the key to the lab. Please contact m.furmanek@northeastern.edu if you will need lab-keys. Prepare a $20 deposit in cash. 
 
 
 # Covid-19 requirements
