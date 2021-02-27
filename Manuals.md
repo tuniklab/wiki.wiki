@@ -1,4 +1,5 @@
 * [Synergy - matlab]
+* [VEC/VEL]
 * [Cinematik - matlab]
 * [QTM]
 * [EMG]
