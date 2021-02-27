@@ -18,6 +18,12 @@ Below there is a check-list with things new MNL members need to get started. It 
 
 
 # Google service
+A lot of services used in MNL depend on google infrastructure, and completing the following steps ASAP:
+* If you don't have one already, create a gmail account.
+* Set your @northeastern email address as an alternate to your Google account following these instructions.
+* Add MNL's calendars to your google calendar.
+* Set your display name [Name Surname] in all google services.
+
 # Training
 # Github
 # Slack
