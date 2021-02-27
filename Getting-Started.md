@@ -20,9 +20,9 @@ Below there is a check-list with things new MNL members need to get started. It 
 A lot of services used in MNL depend on google infrastructure, please completing the following steps ASAP:
 * If you don't have one already, create a [Gmail account](https://support.google.com/mail/answer/56256?hl=en).
 * Set your @northeastern email address as an [alternative](https://support.google.com/accounts/answer/176347?co=GENIE.Platform%3DDesktop&hl=en) to your Google account.
-* Automatically [forward](https://support.google.com/mail/answer/10957?hl=en) Gmail messages to @northeastern account
-* Add shared MNL's calendars to your Google calendar.
+* Automatically [forward](https://support.google.com/mail/answer/10957?hl=en) Gmail messages to @northeastern account.
 * Set your display name [Name Surname] in all google services.
+* Add shared MNL's calendars to your Google calendar.
 
 # Training
 # Github
