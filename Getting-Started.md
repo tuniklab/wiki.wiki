@@ -22,8 +22,7 @@ A lot of services used in MNL depend on google infrastructure, please completing
 * Set your @northeastern Gmail address as an [alternative](https://support.google.com/accounts/answer/176347?co=GENIE.Platform%3DDesktop&hl=en) to your Google account.
 * Automatically [forward](https://support.google.com/mail/answer/10957?hl=en) Gmail messages to @northeastern account.
 * Set your [display name](https://support.google.com/groups/answer/9792796?hl=en) [Name Surname] in all google services.
-* Add shared MNL's calendars to your Google calendar (after providing your G-mail info, see lab orientation).
-#1 Movement Neuroscience Lab, #2 Student Schedel, 3# Experiment Schedule 
+* Add shared MNL's calendars to your Google calendar: "Movement Neuroscience Lab", "Student Schedule", "Experiment Schedule".
 
 # Training
 Complete the following training courses:
