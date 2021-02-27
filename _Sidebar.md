@@ -15,3 +15,5 @@
 - [MNL](https://www.northeastern.edu/tuniklab/)
 - [SENIAM](http://www.seniam.org/)
 - [ISMC](https://i-s-m-c.org/)
+- [SfN](https://www.sfn.org/)
+- [NCM](https://ncm-society.org/)
