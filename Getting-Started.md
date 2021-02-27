@@ -6,9 +6,10 @@ This wiki should be updated frequently and help all MNL members with good work o
 
 Below there is a check-list with things new MNL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab.
 * Google service
-* Google calendar
 * Training
-* Access to lab
 * Github
+* Slack
+* Access to lab
+* Lab orientation
 * Covid-19 requirements
 
