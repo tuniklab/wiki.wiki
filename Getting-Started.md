@@ -52,5 +52,6 @@ We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @
 
 
 # Covid-19 requirements
-* [COVID-19 Info](https://www.northeastern.edu/uhcs/covid-19-resources-and-information-for-students-in-massachusetts/)
+* [Covid-19 NEU](https://news.northeastern.edu/coronavirus/university-messages/)
+* [Covid-19 Mass Info](https://www.northeastern.edu/uhcs/covid-19-resources-and-information-for-students-in-massachusetts/)
 * [FAQ](https://news.northeastern.edu/coronavirus/reopening/frequently-asked-questions/)
