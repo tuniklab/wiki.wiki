@@ -23,7 +23,7 @@ A lot of services used in MNL depend on google infrastructure, please completing
 
 # Lab orientation
 Once setup all accounts, please send to m.furmanek@northeastern.edu the following info:
-1. @northeasrern, @gmial
+1. @northeasrern.edu, @gmial.com
 2. major, year, (graduate/undergraduate)
 3. phone number format: 000-000-0000
 4. photo (file name: [FirtsName Surname], size) to add to our [MNL webpage](https://www.northeastern.edu/tuniklab/current-lab-members/)
