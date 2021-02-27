@@ -43,8 +43,14 @@ Step 6:  Select: Biomedical Responsible Conduct of Research.
 
 
 # Slack
-We have a slack group for MNL, you can sign up with your @northeastern.edu email address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)
+We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu email address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)
 
 # Access to lab
+
+
 # Lab orientation
+
+
 # Covid-19 requirements
+* [COVID-19 RESOURCES AND INFORMATION FOR STUDENTS IN MASSACHUSETTS](https://www.northeastern.edu/uhcs/covid-19-resources-and-information-for-students-in-massachusetts/)
+* [FAQ](https://news.northeastern.edu/coronavirus/reopening/frequently-asked-questions/)
