@@ -23,6 +23,7 @@ A lot of services used in MNL depend on google infrastructure, please completing
 * Automatically [forward](https://support.google.com/mail/answer/10957?hl=en) Gmail messages to @northeastern account.
 * Set your [display name](https://support.google.com/groups/answer/9792796?hl=en) [Name Surname] in all google services.
 * Add shared MNL's calendars to your Google calendar (after providing your G-mail info, see lab orientation).
+#1 Movement Neuroscience Lab, #2 Student Schedel, 3# Experiment Schedule 
 
 # Training
 Complete the following training courses:
@@ -41,14 +42,24 @@ Step 6:  Select: Biomedical Responsible Conduct of Research.
 * To be added, you need to provide your advisor with your GitHub account name. This is not the same as the email you used when you signed up. You can find your account name by clicking on your avatar picture on the top right corner of your screen; this will show you a menu saying "Signed in as" followed by your account name. Sending your email address will not allow your advisor to add you to github, unless you make your email public. This is not the default option when you sign up: your email is not public by default.
 * More info on git & GitHub here. Membership to tuniklab gives you unlimited private organization repositories, and ensures that code you contribute is accessible by members of your lab.
 
-
 # Slack
 We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu email address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)
+
+# Lab orientation
+Once setup, please send to m.furmanek@northeastern.edu to the following info:
+1. @northeasrern, @gmial
+2. major, year, (graduate/undergraduate)
+3. phone number
+4. photo (file name: [FirtsName Surname]) to add to our [MNL webpage](https://www.northeastern.edu/tuniklab/current-lab-members/)
+5. If you haven't done it yet please schedule a lab-tour required for all new lab members.
+
+
+
 
 # Access to lab
 
 
-# Lab orientation
+
 
 
 # Covid-19 requirements
