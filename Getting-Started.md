@@ -27,8 +27,8 @@ A lot of services used in MNL depend on google infrastructure, please completing
 # Training
 Complete the following training courses:
 
-*Human Subject Protection and Research Integrity Training. Complete this training class (~3 hours) and send the certificate pdf to your advisor. Update: This might be an old link, please try this.
-*NSF Responsible Conduct of Research. Complete NSF's RCR training class. See also this. A passing grade of 80% must be achieved on the quizzes taken at the end of these modules. Notification of successful completion of on-line training will be provided by e-mail to the student, post-doc fellow, or faculty, and to the Office of Research Compliance.
+* Human Subject Protection and Research Integrity Training. Complete this training class (~3 hours) and send the certificate pdf to your advisor. Update: This might be an old link, please try this.
+* NSF Responsible Conduct of Research. Complete NSF's RCR training class. See also this. A passing grade of 80% must be achieved on the quizzes taken at the end of these modules. Notification of successful completion of on-line training will be provided by e-mail to the student, post-doc fellow, or faculty, and to the Office of Research Compliance.
 
 
 # Github
