@@ -48,12 +48,12 @@ Complete the following training courses:
 
 * The Collaborative Institutional Training Initiative ([CITI Program](https://about.citiprogram.org/en/homepage/)): Human Subjects Research (HSR) - Biomedical Responsible Conduct of Research. Complete this training class and send the certificate pdf to your advisor. All details regarding registration are at the bottom [here](https://research.northeastern.edu/nu-res/training/)
 
-Step 1:  Go to: [CITI Program](https://about.citiprogram.org/en/series/human-subjects-research-hsr/)  
-Step 2:  Click "Register" tab on the top right side.  
-Step 3: Type in "Northeastern University" in the organization box.  
-Step 4:  Agree to terms of service/privacy policy & affirm you are an affiliate of NEU (check boxes).   
-Step 5:  Create user ID, password and assign email address, answer security questions.  
-Step 6:  Select: Biomedical Responsible Conduct of Research.  
+> Step 1:  Go to: [CITI Program](https://about.citiprogram.org/en/series/human-subjects-research-hsr/)  
+> Step 2:  Click "Register" tab on the top right side.  
+> Step 3: Type in "Northeastern University" in the organization box.  
+> Step 4:  Agree to terms of service/privacy policy & affirm you are an affiliate of NEU (check boxes).   
+> Step 5:  Create user ID, password and assign email address, answer security questions.  
+> Step 6:  Select: Biomedical Responsible Conduct of Research.  
 
 * MATLAB Fundamentals [here](https://matlabacademy.mathworks.com/R2020b/portal.html?course=mlbe&s_tid=mlac_mlbe_bod)
 
