@@ -43,6 +43,8 @@ Step 6:  Select: Biomedical Responsible Conduct of Research.
 
 
 # Slack
+We have a slack group for MNL, you can sign up with your @northeastern.edu email address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)
+
 # Access to lab
 # Lab orientation
 # Covid-19 requirements
