@@ -17,3 +17,4 @@
 - [ISMC](https://i-s-m-c.org/)
 - [SfN](https://www.sfn.org/)
 - [NCM](https://ncm-society.org/)
+- [DLC](http://www.mackenziemathislab.org/deeplabcut)
