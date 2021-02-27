@@ -27,7 +27,7 @@ A lot of services used in MNL depend on google infrastructure, please completing
 # Training
 Complete the following training courses:
 
-* The Collaborative Institutional Training Initiative ([CITI Program](https://about.citiprogram.org/en/homepage/)): Human Subjects Research (HSR) - Biomedical Responsible Conduct of Research. Complete this training class (~3-5 hours) and send the certificate pdf to your advisor. All details regarding registration are at the bottom [here](https://research.northeastern.edu/nu-res/training/)
+* The Collaborative Institutional Training Initiative ([CITI Program](https://about.citiprogram.org/en/homepage/)): Human Subjects Research (HSR) - Biomedical Responsible Conduct of Research. Complete this training class and send the certificate pdf to your advisor. All details regarding registration are at the bottom [here](https://research.northeastern.edu/nu-res/training/)
 
 
 
