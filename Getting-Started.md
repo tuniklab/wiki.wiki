@@ -13,3 +13,12 @@ Below there is a check-list with things new MNL members need to get started. It 
 * Lab orientation
 * Covid-19 requirements
 
+
+
+# Google service
+# Training
+# Github
+# Slack
+# Access to lab
+# Lab orientation
+# Covid-19 requirements
