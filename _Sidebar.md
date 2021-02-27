@@ -7,6 +7,7 @@
 - [Github and Code Repositories](https://github.com/tuniklab/wiki/wiki/Github-and-Code-Repositories)
 - [Important Papers](https://github.com/tuniklab/wiki/wiki/Important-Papers)
 - [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
+- [Contact](https://github.com/tuniklab/wiki/wiki/Contact)
 
 **Private Pages (only with access)**
 - [Accounts & Access](https://github.com/tuniklab/wiki/wiki/Accounts-&-Access)
