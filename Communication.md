@@ -1,3 +1,3 @@
-Goole calendar
-Trello
-Slack
+* Goole calendar
+* Trello
+* Slack
