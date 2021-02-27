@@ -11,6 +11,7 @@ Below there is a check-list with things new MNL members need to get started. It 
 * Github
 * Slack
 * Access to lab
+* Lab webpage info
 * Lab orientation
 * Covid-19 requirements
 
