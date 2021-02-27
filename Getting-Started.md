@@ -5,7 +5,7 @@ This wiki should be updated frequently and help all MNL members with good work o
 
 
 Below there is a check-list with things new MNL members need to get started. It should help you navigate around all things you need to do within your first week in the lab.
-* Google service
+* [Google service](https://github.com/tuniklab/wiki/wiki/Getting-Started#google-service)
 * Training
 * Github
 * Slack
