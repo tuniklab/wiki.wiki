@@ -6,14 +6,13 @@ Welcome to the Movement Neuroscience Lab (**MNL**) aka **TunikLab** team. This w
 
 Below there is a check-list with things new MNL members need to get started. It should help you navigate around all things you need to do within your first week in the lab.
 * [Google service](https://github.com/tuniklab/wiki/wiki/Getting-Started#google-service)
-* Training
-* Github
-* Slack
-* Access to lab
-* Lab webpage info
-* Lab orientation
-* Covid-19 requirements
-
+* [Training](https://github.com/tuniklab/wiki/wiki/Getting-Started#training)
+* [Github](https://github.com/tuniklab/wiki/wiki/Getting-Started#github)
+* [Slack](https://github.com/tuniklab/wiki/wiki/Getting-Started#slack)
+* [Access to lab](https://github.com/tuniklab/wiki/wiki/Getting-Started#access-to-lab)
+* [Lab webpage info](https://github.com/tuniklab/wiki/wiki/Getting-Started#lab-webpage-info)
+* [Lab orientation](https://github.com/tuniklab/wiki/wiki/Getting-Started#lab-orientation)
+* [Covid-19](https://github.com/tuniklab/wiki/wiki/Getting-Started#covid--19)
 
 
 # Google service
@@ -59,7 +58,7 @@ Once setup all accounts, please send to m.furmanek@northeastern.edu the followin
 In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to work early mornings/evenings or weekends you may ask for the key to the lab. Please contact m.furmanek@northeastern.edu if you will need lab-keys. Prepare a $20 deposit in cash. 
 
 
-# Covid-19 requirements
+# Covid-19
 * [Covid-19 NEU](https://news.northeastern.edu/coronavirus/university-messages/)
 * [Covid-19 Mass Info](https://www.northeastern.edu/uhcs/covid-19-resources-and-information-for-students-in-massachusetts/)
 * [FAQ](https://news.northeastern.edu/coronavirus/reopening/frequently-asked-questions/)
