@@ -22,7 +22,7 @@ A lot of services used in MNL depend on google infrastructure, please completing
 * Add shared MNL's calendars to your Google calendar: "Movement Neuroscience Lab", "Student Schedule", "Experiment Schedule".
 
 # Lab orientation
-Once setup all accounts, please send to m.furmanek@northeastern.edu the following info:
+Once setup all accounts, please send to Mariusz: m.furmanek@northeastern.edu the following info:
 1. @northeasrern.edu, @gmial.com
 2. major, year, (graduate/undergraduate)
 3. phone number with the format: 000-000-0000
