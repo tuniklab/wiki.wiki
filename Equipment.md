@@ -1,5 +1,4 @@
 # List of Lab Equipment:
-
 **Stimulators**
 * TMS Magstim Bistim
 * TMS Magstim 200 single pulse
@@ -41,9 +40,8 @@
 * BNC 2090A BNC breakout box
 * DAQ USB 6211 card
 * D-Link wireless hub
-
-
-**List of Lab Supplies (vendors) **
+#
+**List of Lab Supplies (vendors)**
 * Saline for tDCS electrodes 
 * Skin scrubbers to clean skin for EMG prep 
 * Alcohol wipes to clean skin for EMG prep
