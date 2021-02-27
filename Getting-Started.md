@@ -1,1 +1,1 @@
-link
+This is a check-list with things new MNL members need to get started. It should help you navigate around all the numerous small things you need to do within your first week in the lab.
