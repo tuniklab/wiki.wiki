@@ -1,7 +1,7 @@
 # Welcome on board!
 
 This wiki is aimed to be your first source for the information you might need to start working in MNL. Please use it early and use it often. If something in this wiki is wrong, feel free to fix it. If something that an MNL member should know is not here, feel free to add it... 
-This wiki should be updated frequently and help all MNL members with good work organization.
+This wiki should be updated frequently and help all MNL members with the good lab-work organization.
 
 #
 
