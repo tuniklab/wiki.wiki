@@ -1,9 +1,14 @@
-IRB
+**IRB**
+* 2017-2018
+* 2018-2019
+* 2019-2020
+* 2020-2021
 
+***
 
+**Data management**
 
-Data management
-**Data storage and Directory Structure**
+Data storage and Directory Structure
 * All programs should be backed up to the NAS drive to the folder: z:\tuniklab\Software
 * All data should be backed up to the NAS drive to the folder: z:\tuniklab\Studies
 * All programs that run experiments are to be run on the native computer to maximize processing speed. 
