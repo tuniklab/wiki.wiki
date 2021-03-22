@@ -1,3 +1,3 @@
 * Google calendar
-* Trello
-* Slack
+* [Trello](https://trello.com/)
+* [Slack](https://slack.com/)
