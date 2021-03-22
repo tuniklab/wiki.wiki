@@ -4,7 +4,7 @@
 - [Communication](https://github.com/tuniklab/wiki/wiki/Communication)
 - [Manuals](https://github.com/tuniklab/wiki/wiki/Manuals)
 - [Equipment](https://github.com/tuniklab/wiki/wiki/Equipment)
-- [Projects-Data-Storage-Directory](https://github.com/tuniklab/wiki/wiki/Projects-Data-Storage-Directory)
+- [Projects-&-Data](https://github.com/tuniklab/wiki/wiki/Projects-&-Data)
 - [Github and Code Repositories](https://github.com/tuniklab/wiki/wiki/Github-and-Code-Repositories)
 - [Important Papers](https://github.com/tuniklab/wiki/wiki/Important-Papers)
 - [How To Edit](https://github.com/tuniklab/wiki/wiki/how-to-edit)
