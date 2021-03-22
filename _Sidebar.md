@@ -11,7 +11,7 @@
 - [Contact](https://github.com/tuniklab/wiki/wiki/Contact)
 
 **Private Pages (only with access)**
-- [Accounts & Access](https://github.com/tuniklab/wiki/wiki/Accounts-&-Access)
+- [Accounts & Access](https://github.com/tuniklab/wiki-private/wiki)
 
 **Important links**
 - [MNL](https://www.northeastern.edu/tuniklab/)
