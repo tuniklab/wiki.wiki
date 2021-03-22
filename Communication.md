@@ -1,3 +1,3 @@
-* Goole calendar
+* Google calendar
 * Trello
 * Slack
