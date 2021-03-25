@@ -1,4 +1,5 @@
 # List of Lab Equipment:
+#
 **Stimulators**
 * TMS Magstim Bistim
 * TMS Magstim 200 single pulse
@@ -40,6 +41,10 @@
 * BNC 2090A BNC breakout box
 * DAQ USB 6211 card
 * D-Link wireless hub
+#
+**OTHER**
+* Visual Beat - Heart Rate Monitor
+* 3DInnovisions - Desk Cycle2 
 #
 **List of Lab Supplies (vendors)**
 * Saline for tDCS electrodes 
