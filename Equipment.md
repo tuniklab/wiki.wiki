@@ -1,5 +1,4 @@
 # List of Lab Equipment:
-#
 **Stimulators**
 * TMS Magstim Bistim
 * TMS Magstim 200 single pulse
@@ -24,7 +23,7 @@
 * #1 EMG Delsys System Trigno 16 channel wireless EMG (Old), 8 mini electrodes, 8 large electrodes, 1 snap lead electrode
 * #2 EMG Delsys System Trigno 16 channel wireless EMG (New)
 #
-**Computers:**
+**Computers**
 * iMac
 * EXACT (Vizard)
 * Dell optiplex 745
