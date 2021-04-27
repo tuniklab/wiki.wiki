@@ -2,3 +2,4 @@
 * [Zoom](https://zoom.us/) (default app for online meetings)
 * [Trello](https://trello.com/)
 * [Slack](https://slack.com/)
+* [Microsoft Teams](https://www.microsoft.com/en-us/microsoft-teams/teams-for-work?=&ef_id=CjwKCAjw7J6EBhBDEiwA5UUM2lmeEk2vbalcEi3Cb4DcC_r5xW7B00prY7CKuoQfERWetZro50xI_xoC5VQQAvD_BwE:G:s&OCID=AID2100233_SEM_CjwKCAjw7J6EBhBDEiwA5UUM2lmeEk2vbalcEi3Cb4DcC_r5xW7B00prY7CKuoQfERWetZro50xI_xoC5VQQAvD_BwE:G:s&gclid=CjwKCAjw7J6EBhBDEiwA5UUM2lmeEk2vbalcEi3Cb4DcC_r5xW7B00prY7CKuoQfERWetZro50xI_xoC5VQQAvD_BwE&rtc=1)
