@@ -16,7 +16,7 @@ Data storage and Directory Structure
 ***
 
 **Before experiment**
-* Make sure lab is ready 5 min before the participant time slot
+* Make sure lab is setup 5 min before the participant time slot
 * Print and prepare appropriate consent and following forms (available on Z:\IRB\Experiment forms):
 > 1.  IRB approved current Consent (maker sure the consent is for Healthy Subjects or Patient)
 > 2.  General Information Form (Adress, Phone, e-mail, etc.)
