@@ -41,5 +41,5 @@ Data storage and Directory Structure
 * Move collected data to the appropriate folder on the Z-drive, Z:\tuniklab\Studies
 * Add Participant's data to Z:\IRB\MNL_SubjectDataBase
 * For Ethnic follow the [NIH definitions](https://grants.nih.gov/grants/guide/notice-files/not-od-15-089.html)
-* Clean-up equipment (EMGs, VR, table, experimental chair), and lab space
-* Make sure all equipment required re-charging is pluded-in to chargers
+* Clean-up equipment, you may use alcohol pads/wipes (EMGs, VR, table, experimental chair), and lab space
+* Make sure all equipment required re-charging is plugged in to chargers
