@@ -16,20 +16,21 @@ Data storage and Directory Structure
 ***
 
 **Before experiment**
+* Send e-mail to participants with a reminder of the experiment (time slot) and instruction on what to expect during data collection and what to bring (appropriate clothes and shoes, all jewelry should be left home, if VR - contact lenses, if long hear - headband, if EMG - no body lotion, for upper arm placements - tank top, no coffee before TMS study, avoid (fatigue) excessive exercises before data collections, 
 * Make sure lab is setup 5 min before the participant time slot
 * Print and prepare appropriate consent and following forms (available on Z:\IRB\Experiment forms):
 > 1.  IRB approved current Consent (maker sure the consent is for Healthy Subjects or Patient)
 > 2.  General Information Form (Adress, Phone, e-mail, etc.)
 > 3.  Experimental information Form (Notes)
 > 4.  For all TMS studies: Cortical Stimulation Acute Symptoms Questionaire
-* Ask the leader of the experiment what kind of equipment will be used and how can you help with set-up (Participant's folder(s), EMG stickers, calibration, TMS coil calibration, electrodes, VR setup, markers, Brainsight, MRIs, etc.) 
+* Ask the experiment leader what kind of equipment will be used and how you can help with a setup (create Participant's folder(s), EMG stickers, skin scrub, alcohol pads, calibration(s), TMS coil calibration, electrodes, VR setup, markers, Brainsight, MRIs, etc.) 
 
 ***
 
 **During experiment**
 * Follow instructions of the experiment leader
-* If possible be quiet
-* Don't talk to participants and other students during data collection
+* If possible, please be quiet
+* Please, don't talk to participants and other students during data collection
 
 ***
 
