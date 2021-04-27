@@ -6,7 +6,7 @@
 
 ***
 
-**Data management**
+**Data management**  
 Data storage and Directory Structure
 * All programs should be backed up to the NAS drive to the folder: z:\tuniklab\Software
 * All data should be backed up to the NAS drive to the folder: z:\tuniklab\Studies
