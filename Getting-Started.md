@@ -27,7 +27,7 @@ Once setup G-mial account, please send to Mariusz: m.furmanek@northeastern.edu t
 2. major, year, (graduate/undergraduate)
 3. phone number with the format: 000-000-0000
 4. photo (file name: [FirtsName Surname], size: at least 1024 x 768 pixels, 3.5''x 2.5'') to add to our [MNL webpage](https://www.northeastern.edu/tuniklab/current-lab-members/)
-5. If you haven't done it yet please schedule a lab-tour required for all new lab members m.furmanek@northeastern.edu.
+5. If you haven't done it yet please schedule a lab-tour required for all new lab: members m.furmanek@northeastern.edu.
 
 # Slack
 We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu email address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)
