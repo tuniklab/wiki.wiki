@@ -24,6 +24,14 @@ Data storage and Directory Structure
 > 4.  For all TMS studies: Cortical Stimulation Acute Symptoms Questionaire
 * Ask the leader of the experiment what kind of equipment will be used and how can you help with set-up (EMG stickers, calibration, electrodes, VR setup, markers, etc.) 
 
+***
+
+**During experiment**
+* Follow instructions of the leader of the experiment
+* If possible be quiet
+* Don't talk to participants during data collection
+
+***
 
 **After experiment**
 * If TMS studies remember about post-stimulation Symptoms Questionaire
