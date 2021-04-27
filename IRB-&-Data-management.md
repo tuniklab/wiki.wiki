@@ -29,7 +29,7 @@ Data storage and Directory Structure
 **During experiment**
 * Follow instructions of the leader of the experiment
 * If possible be quiet
-* Don't talk to participants during data collection
+* Don't talk to participants and other students during data collection
 
 ***
 
