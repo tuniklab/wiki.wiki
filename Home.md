@@ -14,7 +14,7 @@ Movement Neuroscience Laboratory<br/>
 Northeastern University<br/>
 Bouvé College of Health Sciences<br/>
 Department of Physical Therapy, Movement, and Rehabilitation Science <br/>
-336 Huntington Ave<br/>
+360 Huntington Ave<br/>
 404 Robinson Hall<br/>
 Boston, MA, 02115<br/>
 
