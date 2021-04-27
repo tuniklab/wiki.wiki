@@ -18,11 +18,11 @@ Data storage and Directory Structure
 **Before experiment**
 * Make sure lab is ready 5 min before the participant time slot
 * Print and prepare appropriate consent and following forms (available on Z:\IRB\Experiment forms):
-1.  IRB approved current Consent (maker sure the consent is for Healthy Subjects or Patient)
-2.  General Information Form (Adress, Phone, e-mail, etc.)
-3.  Experimental information Form (Notes)
-4.  For all TMS studies: Cortical Stimulation Acute Symptoms Questionaire
-* Ask leader what kind of equipment will be used and how can you help with set-up (EMG stickers, calibration, electrodes, VR setup, markers, etc.) 
+> 1.  IRB approved current Consent (maker sure the consent is for Healthy Subjects or Patient)
+> 2.  General Information Form (Adress, Phone, e-mail, etc.)
+> 3.  Experimental information Form (Notes)
+> 4.  For all TMS studies: Cortical Stimulation Acute Symptoms Questionaire
+* Ask the leader of the experiment what kind of equipment will be used and how can you help with set-up (EMG stickers, calibration, electrodes, VR setup, markers, etc.) 
 
 
 **After experiment**
