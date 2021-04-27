@@ -16,7 +16,7 @@ Data storage and Directory Structure
 ***
 
 **Before experiment**
-* Send e-mail to participants with a reminder of the experiment (time slot) and instruction on what to expect during data collection and what to bring (appropriate clothes and shoes, all jewelry should be left home, if VR - contact lenses, if long hear - headband, if EMG - no body lotion, for upper arm placements - tank top, no coffee before TMS study, avoid (fatigue) excessive exercises before data collections, 
+* Send e-mail to the participant(s) with a reminder of the experiment (time slot) and instruction on what to expect, how to prepare, and what to bring to the lab for data collection session (appropriate clothes and/or shoes, all jewelry should be left home, if VR - contact lenses, if long hear - headband, if EMG - no body lotion, for upper arm placements - tank top, no coffee before TMS study, avoid (fatigue) excessive exercises before data collection, use restroom before the session, switch off the cell phone(s), etc. 
 * Make sure lab is setup 5 min before the participant time slot
 * Print and prepare appropriate consent and following forms (available on Z:\IRB\Experiment forms):
 > 1.  IRB approved current Consent (maker sure the consent is for Healthy Subjects or Patient)
