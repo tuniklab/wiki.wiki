@@ -16,21 +16,22 @@ Data storage and Directory Structure
 ***
 
 **Before experiment**
+* Make sure lab is ready 5 min before the participant time slot
 * Print and prepare appropriate consent and following forms (available on Z:\IRB\Experiment forms):
 * IRB approved current Consent (maker sure the consent is for Healthy Subjects or Patient)
 * General Information Form (Adress, Phone, e-mail, etc.)
 * Experimental information Form (Noes)
 * For all TMS studies: Cortical Stimulation Acute Symptoms Questionaire
 * Subject Payment Log ($10 per hour)
-* Ask leader what kind of equipment will be used and how can you help with set-up (EMG stickers, calibration, electrodes, VR, markers,etc.) 
+* Ask leader what kind of equipment will be used and how can you help with set-up (EMG stickers, calibration, electrodes, VR setup, markers, etc.) 
 
 
 **After experiment**
-* If TMS studies remember about Post-stimulation Symptoms Questionaire
+* If TMS studies remember about post-stimulation Symptoms Questionaire
 * Make sure Participant sign Subject Payment Log 
 * Make sure Participant sign the Subject Reimbursement Tunik_Lab form (binder)
 * Move data to the appropriate folder on the Z-drive, z:\tuniklab\Studies
-* Add Participant's data to Z:\IRB\SubjectDataBase_MNL
+* Add Participant's data to Z:\IRB\MNL_SubjectDataBase
 * For Ethnic follow the [NIH definitions](https://grants.nih.gov/grants/guide/notice-files/not-od-15-089.html)
-* Clean equipment (EMGs, VR, table, experimental chair), and lab space
+* Clean-up equipment (EMGs, VR, table, experimental chair), and lab space
 * Make sure all equipment required re-charging is pluded-in to chargers
