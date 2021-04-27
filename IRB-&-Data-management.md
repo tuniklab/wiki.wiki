@@ -22,7 +22,7 @@ Data storage and Directory Structure
 > 2.  General Information Form (Adress, Phone, e-mail, etc.)
 > 3.  Experimental information Form (Notes)
 > 4.  For all TMS studies: Cortical Stimulation Acute Symptoms Questionaire
-* Ask the leader of the experiment what kind of equipment will be used and how can you help with set-up (Participant's folder(s), EMG stickers, calibration, electrodes, VR setup, markers, Brainsight, MRIs, etc.) 
+* Ask the leader of the experiment what kind of equipment will be used and how can you help with set-up (Participant's folder(s), EMG stickers, calibration, TMS coil calibration, electrodes, VR setup, markers, Brainsight, MRIs, etc.) 
 
 ***
 
