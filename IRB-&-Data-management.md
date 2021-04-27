@@ -8,8 +8,8 @@
 
 **Data management**  
 Data storage and Directory Structure
-* All programs should be backed up to the NAS drive to the folder: z:\tuniklab\Software
-* All data should be backed up to the NAS drive to the folder: z:\tuniklab\Studies
+* All programs should be backed up to the NAS drive to the folder: Z:\tuniklab\Software
+* All data should be backed up to the NAS drive to the folder: Z:\tuniklab\Studies
 * All programs that run experiments are to be run on the native computer to maximize processing speed. 
 * All programs for data analysis should be copied into the relevant study folder on the NAS drive and run from there.
 
@@ -30,7 +30,7 @@ Data storage and Directory Structure
 * If TMS studies remember about post-stimulation Symptoms Questionaire
 * Make sure Participant sign Subject Payment Log 
 * Make sure Participant sign the Subject Reimbursement Tunik_Lab form (binder)
-* Move data to the appropriate folder on the Z-drive, z:\tuniklab\Studies
+* Move data to the appropriate folder on the Z-drive, Z:\tuniklab\Studies
 * Add Participant's data to Z:\IRB\MNL_SubjectDataBase
 * For Ethnic follow the [NIH definitions](https://grants.nih.gov/grants/guide/notice-files/not-od-15-089.html)
 * Clean-up equipment (EMGs, VR, table, experimental chair), and lab space
