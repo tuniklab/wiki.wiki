@@ -27,7 +27,7 @@ Data storage and Directory Structure
 ***
 
 **During experiment**
-* Follow instructions of the leader of the experiment
+* Follow instructions of the experiment leader
 * If possible be quiet
 * Don't talk to participants and other students during data collection
 
