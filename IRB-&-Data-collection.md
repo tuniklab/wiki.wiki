@@ -38,7 +38,7 @@ Data storage and Directory Structure
 * If TMS study remember about post-stimulation Symptoms Questionaire
 * Make sure Participant signed Subject Payment Log (in general $10 per hour)
 * Make sure Participant signed the Subject Reimbursement Tunik_Lab form (binder)
-* Move collected data to the appropriate folder on the Z-drive, Z:\tuniklab\Studies
+* Copy collected data to the appropriate folder on the Z-drive, Z:\tuniklab\Studies
 * Add Participant's data to Z:\IRB\MNL_SubjectDataBase
 * For Ethnic follow the [NIH definitions](https://grants.nih.gov/grants/guide/notice-files/not-od-15-089.html)
 * Clean-up equipment, you may use alcohol pads/wipes (EMGs, VR, table, experimental chair), and lab space
