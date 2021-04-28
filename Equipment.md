@@ -42,7 +42,7 @@
 * D-Link wireless hub
 #
 **OTHER**
-* Visual Beat - Heart Rate Monitor
+* Visual Beat (Wellue) - Heart Rate Monitor
 * 3DInnovisions - Desk Cycle2 
 #
 **List of Lab Supplies (vendors)**
