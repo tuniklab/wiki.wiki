@@ -13,7 +13,7 @@ Principal Investigator (PI): [**Gene Tunik**](https://bouve.northeastern.edu/bch
 [**Movement Neuroscience Laboratory**](https://github.com/tuniklab/wiki/blob/master/pdf/MNL%20Lab%20Flyer.pdf)
 Northeastern University<br/>
 Bouvé College of Health Sciences<br/>
-Department of Physical Therapy, Movement, and Rehabilitation Science <br/>
+Department of Physical Therapy, Movement, and Rehabilitation Sciences <br/>
 360 Huntington Ave<br/>
 404 Robinson Hall<br/>
 Boston, MA, 02115<br/>
