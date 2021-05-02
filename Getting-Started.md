@@ -41,6 +41,7 @@ In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to w
 * Get a GitHub account using your @northeastern email (if you already have one, add your @northeastern email to your github account). Ask your advisor to add you to the tuniklab organization on GitHub, as well as on your lab team and any other appropriate teams.
 * To be added, you need to provide your advisor with your GitHub account name. This is not the same as the email you used when you signed up. You can find your account name by clicking on your avatar picture on the top right corner of your screen; this will show you a menu saying "Signed in as" followed by your account name. Sending your email address will not allow your advisor to add you to github, unless you make your email public. This is not the default option when you sign up: your email is not public by default.
 * More info on git & GitHub here. Membership to tuniklab gives you unlimited private organization repositories, and ensures that code you contribute is accessible by members of your lab.
+* If you are not working directly on software/programming, a github account is still important to ensure that you can get access to the private wiki which stores our credentials for different platforms.
 
 
 # Training
