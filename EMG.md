@@ -1,3 +1,5 @@
+For a PDF version of this wiki article without the video links, click [here](https://github.com/tuniklab/wiki/blob/master/pdf/Electrode%20Placement%20and%20Manual%20Muscle%20Testing%20Procedure.pdf).
+
 # Intrinsics
 
 | Muscle | Sensor placement | Manual testing | Images (R UE) | Subject images |
