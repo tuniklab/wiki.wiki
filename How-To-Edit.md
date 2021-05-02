@@ -49,7 +49,8 @@ To add a new page, you would click the `New Page` button in the top right, and y
 
 ---
 
-Enter Bulleted Lists like this to get the following output:
+## Bulleted Lists
+
 ### Input: 
 ```markdown
 - One
@@ -62,7 +63,8 @@ Enter Bulleted Lists like this to get the following output:
 - Three
 
 ---
-Enter ordered lists like this:
+## Numbered Lists
+
 ### Input: 
 ```markdown
 1. One
@@ -76,7 +78,7 @@ Enter ordered lists like this:
 
 ---
 
-
+## Tables
 To make a table, I would recommend using [https://www.tablesgenerator.com/markdown_tables](https://www.tablesgenerator.com/markdown_tables), which generates them for your. A table like this will output to the following:
 
 ### Input: 
@@ -86,13 +88,41 @@ To make a table, I would recommend using [https://www.tablesgenerator.com/markdo
 |  Cell Contents | More Stuff   | And Again    |
 | You Can Also   | Put Pipes In | Like this \| |
 ```
+
+### Output: 
 | Column 1       | Column 2     | Column 3     |
 | :------------- | :----------: | -----------: |
 |  Cell Contents | More Stuff   | And Again    |
 | You Can Also   | Put Pipes In | Like this \| |
 
-You can make things **Bold**, *Italics*, ~strikethrough~.
+## Formatting
 
+### Input:
+
+```markdown
+**Bold**, *Italics*, ~strikethrough~
+```
+
+### Output:
+
+**Bold**, *Italics*, ~strikethrough~
+
+---
+
+
+## Headings
+
+### Input:
+```markdown
+# Heading 1
+## Heading 2
+### Heading 3
+#### Heading 4
+##### Heading 5
+###### Heading 6
+```
+
+### Output: 
 # Heading 1
 ## Heading 2
 ### Heading 3
@@ -100,12 +130,31 @@ You can make things **Bold**, *Italics*, ~strikethrough~.
 ##### Heading 5
 ###### Heading 6
 
-You can link to other sections like this [Link to top MNL section](#Movement-Neuroscience-Lab-MNL-Wiki)
+---
 
-You can do in-line code like this: `print("Hello World!")`
-
-You can do code blocks like this:
+## Code (Inline)
+### Input:
+```markdown
+A simple hello world program is: `print("Hello World!")`
 ```
+### Output:
+A simple hello world program is: `print("Hello World!")`
+
+---
+
+## Code (Block)
+
+### Input:
+~~~markdown
+```python
 def helloWorld():
     print("Hello World!")
 ```
+~~~
+
+### Output:
+```python
+def helloWorld():
+    print("Hello World!")
+```
+---
