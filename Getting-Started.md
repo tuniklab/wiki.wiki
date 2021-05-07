@@ -15,23 +15,24 @@ Below there is a check-list with things new MNL members need to get started. It 
 * [Covid-19 Protocols](https://github.com/tuniklab/wiki/wiki/Getting-Started#covid-19-protocols)
 
 # Google service
-A lot of services used in MNL depend on google infrastructure, please completing the following steps ASAP:
+A lot of services used in MNL depend on google infrastructure, please complete the following steps ASAP:
 * If you don't have one already, create a [Gmail account](https://support.google.com/mail/answer/56256?hl=en).
 * Set your @northeastern Gmail address as an [alternative](https://support.google.com/accounts/answer/176347?co=GENIE.Platform%3DDesktop&hl=en) to your Google account.
 * Automatically [forward](https://support.google.com/mail/answer/10957?hl=en) Gmail messages to @northeastern account.
 * Set your [display name](https://support.google.com/groups/answer/9792796?hl=en) [Name Surname] in all google services.
-* Add shared MNL's calendars to your Google calendar: "Movement Neuroscience Lab", "Student Schedule", "Experiment Schedule".
+* Add shared MNL calendars to your Google calendar: "Movement Neuroscience Lab", "Student Schedule", "Experiment Schedule".
 
 # Lab orientation
-Once setup G-mial account, please send to Mariusz: m.furmanek@northeastern.edu the following info:
-1. @northeasrern.edu, @gmial.com
+After setting up G-mial account please send the following info to Mariusz: m.furmanek@northeastern.edu:
+1. @northeastern.edu, @gmail.com
 2. major, year, (graduate/undergraduate)
 3. phone number with the format: 000-000-0000
-4. photo (file name: [FirtsName Surname], size: at least 1024 x 768 pixels, 3.5''x 2.5'') to add to our [MNL webpage](https://www.northeastern.edu/tuniklab/current-lab-members/)
-5. If you haven't done it yet please schedule a lab-tour required for all new lab: members m.furmanek@northeastern.edu.
+4. photo (file name: [FirstName Surname], size: at least 1024 x 768 pixels, 3.5''x 2.5'') to add to our [MNL webpage](https://www.northeastern.edu/tuniklab/current-lab-members/)
+5. If you haven't done it yet please schedule a lab-tour required for all new lab members: m.furmanek@northeastern.edu.
 
 # Slack
-We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu email address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)
+We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu e-mail address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)
+Workspace: Movement Neuroscience Lab (tuniklab.slack.com)
 
 # Access to lab
 In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to work early mornings/evenings or weekends you may ask for the key to the lab. Please contact m.furmanek@northeastern.edu if you will need lab-keys. Prepare a $20 deposit in cash. 
