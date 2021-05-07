@@ -32,7 +32,7 @@ After setting up G-mial account please send the following info to Mariusz: m.fur
 
 # Slack
 We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu e-mail address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)  
-Workspace: Movement Neuroscience Lab (tuniklab.slack.com)
+* Workspace: tuniklab.slack.com (Movement Neuroscience Lab)
 
 # Access to lab
 In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to work early mornings/evenings or weekends you may ask for the key to the lab. Please contact m.furmanek@northeastern.edu if you will need lab-keys. Prepare a $20 deposit in cash. 
