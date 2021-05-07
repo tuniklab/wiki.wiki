@@ -31,7 +31,7 @@ After setting up G-mial account please send the following info to Mariusz: m.fur
 5. If you haven't done it yet please schedule a lab-tour required for all new lab members: m.furmanek@northeastern.edu.
 
 # Slack
-We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu e-mail address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)
+We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu e-mail address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)  
 Workspace: Movement Neuroscience Lab (tuniklab.slack.com)
 
 # Access to lab
