@@ -49,7 +49,7 @@ In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to w
 # Training
 Complete the following training courses:
 
-* The Collaborative Institutional Training Initiative ([CITI Program](https://about.citiprogram.org/en/homepage/)): Human Subjects Research (HSR) - Biomedical Responsible Conduct of Research. Complete this training class and send the certificate [Surname Name.pdf] to your advisor. All details regarding registration are at the bottom [here](https://research.northeastern.edu/nu-res/training/)
+* The Collaborative Institutional Training Initiative ([CITI Program](https://about.citiprogram.org/en/homepage/)): Human Subjects Research (HSR) - Biomedical Responsible Conduct of Research. Complete this training class and send the certificate [Surname Name_MM-YYYY.pdf] to your advisor. All details regarding registration are at the bottom [here](https://research.northeastern.edu/nu-res/training/)
 
 > Step 1:  Go to: [CITI Program](https://about.citiprogram.org/en/series/human-subjects-research-hsr/)  
 > Step 2:  Click "Register" tab on the top right side.  
