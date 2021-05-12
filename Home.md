@@ -1,6 +1,6 @@
 # Movement Neuroscience Lab (MNL) Wiki
 
-<img src="https://github.com/tuniklab/wiki/raw/master/img/emg/MNL.png" width="100px"/>
+<img src="https://github.com/tuniklab/wiki/raw/master/img/emg/MNL.png" width="80px"/>  
 Welcome to the MNL Wiki! Here you will find information based on all ongoing projects and technologies used in the lab. If a given link does not work, that indicates that the link you clicked on leads to a private wiki page - and you do not have permission to access it. If you believe you should have access to it, please contact Garrit Strenge (strenge.g@northeastern.edu) or Mariusz Furmanek (m.furmanek@northeastern.edu). Thank you!
 
 
