@@ -36,7 +36,8 @@ We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @
 * Workspace: tuniklab.slack.com (Movement Neuroscience Lab)
 
 # Access to lab
-In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to work early mornings/evenings or weekends you may ask for the key to the lab. Please contact m.furmanek@northeastern.edu if you will need lab-keys. Prepare a $20 deposit in cash. 
+In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to work early mornings/evenings or weekends you may ask for the key to the lab. Please contact m.furmanek@northeastern.edu if you will need lab-keys. Prepare a $20 deposit in cash.  
+Please always make sure that the main door is locked when leaving the lab.
 
 
 
