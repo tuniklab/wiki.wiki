@@ -18,7 +18,7 @@ Below there is a check-list with things new MNL members need to get started. It 
 # Google service
 A lot of services used in MNL depend on google infrastructure, please complete the following steps ASAP:
 * If you don't have one already, create a [Gmail account](https://support.google.com/mail/answer/56256?hl=en).
-* Set your @northeastern Gmail address as an [alternative](https://support.google.com/accounts/answer/176347?co=GENIE.Platform%3DDesktop&hl=en) to your Google account.
+* Set your @northeastern e-mail address as an [alternative](https://support.google.com/accounts/answer/176347?co=GENIE.Platform%3DDesktop&hl=en) to your Google account.
 * Automatically [forward](https://support.google.com/mail/answer/10957?hl=en) Gmail messages to @northeastern account.
 * Set your [display name](https://support.google.com/groups/answer/9792796?hl=en) [Name Surname] in all google services.
 * Add shared MNL calendars to your Google calendar: "Movement Neuroscience Lab", "Student Schedule", "Experiment Schedule".
