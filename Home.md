@@ -24,4 +24,4 @@ Boston, MA, 02115<br/>
 * Office: 617-373-2924
 * E-mail: tuniklab@gmail.com
 * [www.northeastern.edu/tuniklab/](https://www.northeastern.edu/tuniklab/)
-* [www.northeastern.edu/tuniklab/]https://tuniklab.sites.northeastern.edu/)
+* [www.northeastern.edu/tuniklab/](https://tuniklab.sites.northeastern.edu/)
