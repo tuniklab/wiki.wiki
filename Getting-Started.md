@@ -25,7 +25,7 @@ A lot of services used in MNL depend on google infrastructure, please complete t
 * Once you are added to the Tunik Lab Google Group, you need to make sure you have email notifications set to ensure you get all messages sent within this group straight to your inbox. To check this, follow [this link](https://groups.google.com/my-groups). Once you are logged into the correct Google account associated with the Gmail you are using for the Tunik Lab, make sure the "Subscription" option is marked to "Each email" instead of the default "No email."
 
 # Lab orientation
-After setting up G-mial account please send the following info to Mariusz: m.furmanek@northeastern.edu:
+After setting up Gmail account please send the following info to Mariusz: m.furmanek@northeastern.edu:
 1. @northeastern.edu, @gmail.com
 2. major, year, (graduate/undergraduate)
 3. phone number with the format: 000-000-0000
