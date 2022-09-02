@@ -25,19 +25,19 @@ A lot of services used in MNL depend on google infrastructure, please complete t
 * Once you are added to the Tunik Lab Google Group, you need to make sure you have email notifications set to ensure you get all messages sent within this group straight to your inbox. To check this, follow [this link](https://groups.google.com/my-groups). Once you are logged into the correct Google account associated with the Gmail you are using for the Tunik Lab, make sure the "Subscription" option is marked to "Each email" instead of the default "No email."
 
 # Lab orientation
-After setting up Gmail account please send the following info to Mariusz: m.furmanek@northeastern.edu:
+After setting up Gmail account please send the following info to Tom: gassner.t@northeastern.edu:
 1. @northeastern.edu, @gmail.com
 2. major, year, (graduate/undergraduate)
 3. phone number with the format: 000-000-0000
 4. photo (file name: [FirstName Surname], format: JPG, size: at least 1024 x 768 pixels, 3.5''x 2.5'') to add to our [MNL webpage](https://www.northeastern.edu/tuniklab/current-lab-members/)
-5. If you haven't done it yet please schedule a lab-tour required for all new lab members: m.furmanek@northeastern.edu.
+5. If you haven't done it yet please schedule a lab-tour required for all new lab members: gassner.t@northeastern.edu.
 
 # Slack
 We have a [SLACK](https://slack.com/) group for MNL, you can sign up with your @northeastern.edu e-mail address [here](https://app.slack.com/client/T1XFBCJ6A/C1XF9P23W)  
 * Workspace: tuniklab.slack.com (Movement Neuroscience Lab)
 
 # Access to lab
-In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to work early mornings/evenings or weekends you may ask for the key to the lab. Please contact m.furmanek@northeastern.edu if you will need lab-keys. Prepare a $20 deposit in cash. Please always make sure that the main door is locked when leaving the lab.
+In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to work early mornings/evenings or weekends you may ask for the key to the lab. Please contact gassner.t@northeastern.edu if you will need lab-keys. Prepare a $20 deposit in cash. Please always make sure that the main door is locked when leaving the lab.
 
 
 
