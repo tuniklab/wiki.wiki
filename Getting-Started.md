@@ -42,8 +42,8 @@ In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to w
 
 
 # Github
-* Get a GitHub account using your @northeastern email (if you already have one, add your @northeastern email to your github account). Ask your advisor to add you to the tuniklab organization on GitHub, as well as on your lab team and any other appropriate teams.
-* To be added, you need to provide your advisor with your GitHub account name. This is not the same as the email you used when you signed up. You can find your account name by clicking on your avatar picture on the top right corner of your screen; this will show you a menu saying "Signed in as" followed by your account name. Sending your email address will not allow your advisor to add you to github, unless you make your email public. This is not the default option when you sign up: your email is not public by default.
+* Get a GitHub account using your @northeastern email (if you already have one, add your @northeastern email to your github account). Ask Tom (gassner.t@northeastern.edu) to add you to the tuniklab organization on GitHub, as well as on your lab team and any other appropriate teams.
+* To be added, you need to provide Tom with your GitHub account name. This is not the same as the email you used when you signed up. You can find your account name by clicking on your avatar picture on the top right corner of your screen; this will show you a menu saying "Signed in as" followed by your account name. Sending your email address will not allow your advisor to add you to github, unless you make your email public. This is not the default option when you sign up: your email is not public by default.
 * More info on git & GitHub here. Membership to tuniklab gives you unlimited private organization repositories, and ensures that code you contribute is accessible by members of your lab.
 * If you are not working directly on software/programming, a github account is still important to ensure that you can get access to the private wiki which stores our credentials for different platforms.
 
@@ -51,7 +51,7 @@ In general, the lab is open between 9 AM - 5 PM weekly. If you are planning to w
 # Training
 Complete the following training courses:
 
-* The Collaborative Institutional Training Initiative ([CITI Program](https://about.citiprogram.org/en/homepage/)): Human Subjects Research (HSR) - Biomedical Responsible Conduct of Research. Complete this training class and send the certificate [Surname Name_MM-YYYY.pdf] to your advisor. All details regarding registration are at the bottom [here](https://research.northeastern.edu/nu-res/training/)
+* The Collaborative Institutional Training Initiative ([CITI Program](https://about.citiprogram.org/en/homepage/)): Human Subjects Research (HSR) - Biomedical Responsible Conduct of Research. Complete this training class and send the certificate [Surname Name_MM-YYYY.pdf] to Tom. All details regarding registration are at the bottom [here](https://research.northeastern.edu/nu-res/training/)
 
 > Step 1:  Go to: [CITI Program](https://about.citiprogram.org/en/series/human-subjects-research-hsr/)  
 > Step 2:  Click "Register" tab on the top right side.  
