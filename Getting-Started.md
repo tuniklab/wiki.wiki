@@ -27,7 +27,7 @@ A lot of services used in MNL depend on google infrastructure, please complete t
 # Lab orientation
 After setting up Gmail account please send the following info to Tom: gassner.t@northeastern.edu:
 1. @northeastern.edu, @gmail.com
-2. major, year, (graduate/undergraduate)
+2. NUID, major, year, (graduate/undergraduate), birthday(DD/MM/YYYY)
 3. phone number with the format: 000-000-0000
 4. photo (file name: [FirstName Surname], format: JPG, size: at least 1024 x 768 pixels, 3.5''x 2.5'') to add to our [MNL webpage](https://www.northeastern.edu/tuniklab/current-lab-members/)
 5. If you haven't done it yet please schedule a lab-tour required for all new lab members: gassner.t@northeastern.edu.
