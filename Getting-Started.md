@@ -15,7 +15,7 @@ Below there is a check-list with things new MNL members need to get started. It 
 * [Training](https://github.com/tuniklab/wiki/wiki/Getting-Started#training)
 * [Covid-19 Protocols](https://github.com/tuniklab/wiki/wiki/Getting-Started#covid-19-protocols)
 
-Google service
+// #Google service
 A lot of services used in MNL depend on google infrastructure, please complete the following steps ASAP:
 * If you don't have one already, create a [Gmail account](https://support.google.com/mail/answer/56256?hl=en).
 * Set your @northeastern e-mail address as an [alternative](https://support.google.com/accounts/answer/176347?co=GENIE.Platform%3DDesktop&hl=en) to your Google account.
