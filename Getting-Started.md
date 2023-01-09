@@ -15,7 +15,7 @@ Below there is a check-list with things new MNL members need to get started. It 
 * [Training](https://github.com/tuniklab/wiki/wiki/Getting-Started#training)
 * [Covid-19 Protocols](https://github.com/tuniklab/wiki/wiki/Getting-Started#covid-19-protocols)
 
-# Google service
+<!- # Google service
 A lot of services used in MNL depend on google infrastructure, please complete the following steps ASAP:
 * If you don't have one already, create a [Gmail account](https://support.google.com/mail/answer/56256?hl=en).
 * Set your @northeastern e-mail address as an [alternative](https://support.google.com/accounts/answer/176347?co=GENIE.Platform%3DDesktop&hl=en) to your Google account.
@@ -23,6 +23,7 @@ A lot of services used in MNL depend on google infrastructure, please complete t
 * Set your [display name](https://support.google.com/groups/answer/9792796?hl=en) [Name Surname] in all google services.
 * Add shared MNL calendars to your Google calendar: "Movement Neuroscience Lab", "Student Schedule", "Experiment Schedule".
 * Once you are added to the Tunik Lab Google Group, you need to make sure you have email notifications set to ensure you get all messages sent within this group straight to your inbox. To check this, follow [this link](https://groups.google.com/my-groups). Once you are logged into the correct Google account associated with the Gmail you are using for the Tunik Lab, make sure the "Subscription" option is marked to "Each email" instead of the default "No email."
+->
 
 # Lab orientation
 Please send the following info to Tom: gassner.t@northeastern.edu:
